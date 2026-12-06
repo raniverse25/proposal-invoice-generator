@@ -13,4 +13,4 @@ A client-side web tool for freelancers, agencies, and small businesses to create
 - HTML5, CSS3, Vanilla JavaScript
 
 ## Live Demo
-Add your deployed Vercel or GitHub Pages URL here.
+proposal-invoice-generator.vercel.app
